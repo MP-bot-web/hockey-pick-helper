@@ -2,5 +2,6 @@
   // Must match your Worker's name in the Cloudflare dashboard
   "name": "hockey-pick-helper",
   "main": "worker.js",
+  "workers_dev": false,
   "compatibility_date": "2026-11-01"
 }
